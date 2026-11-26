@@ -1,0 +1,54 @@
+<div class="app-shell">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a routerLink="/" class="brand" (click)="closeMenu()">
+        <span class="brand-mark">SE</span>
+        <span class="brand-text">Stay<strong>Ease</strong></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        (click)="toggleMenu()"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" [class.open]="menuOpen()">
+        <a
+          routerLink="/"
+          [routerLinkActiveOptions]="{ exact: true }"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+        >
+          Home
+        </a>
+        <a routerLink="/hotels" routerLinkActive="active" (click)="closeMenu()">Explore Hotels</a>
+        <a routerLink="/smart-match" routerLinkActive="active" class="nav-highlight" (click)="closeMenu()">
+          Smart Stay Match
+        </a>
+        <a routerLink="/manage" routerLinkActive="active" (click)="closeMenu()">Manage Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <router-outlet />
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>StayEase</strong> — Simple, reliable hotel reservations.
+      </div>
+      <div class="footer-links">
+        <a routerLink="/hotels">Hotels</a>
+        <a routerLink="/smart-match">Smart Stay Match</a>
+        <a routerLink="/manage">Manage Booking</a>
+      </div>
+    </div>
+  </footer>
+</div>

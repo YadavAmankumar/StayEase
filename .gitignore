@@ -1,0 +1,42 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Local database configuration
+backend/src/main/resources/application.properties
+
+# Java / Maven
+backend/target/
+*.class
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+npm-debug.log*
+
+# IDE and operating system
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local backups
+*.bak
+*.backup
+
+# Screenshots containing booking/customer details
+screenshots/05_booking_confirmation.png
+screenshots/06_manage_booking.png
+screenshots/08_booking_cancelled.png
